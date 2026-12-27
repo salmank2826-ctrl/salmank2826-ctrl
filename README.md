@@ -2,7 +2,7 @@
 
 **Cybersecurity Specialist | Security Operations, SIEM and EDR**
 
-I'm a cybersecurity professional in Lahore with an MSc in Cybersecurity and a background in UK security systems engineering, technical support and IT service delivery. My focus is security operations: monitoring, alert triage, incident response and detection.
+I'm a cybersecurity professional in Lahore with an MSc in Cybersecurity and a background in security systems engineering, technical support and IT service delivery. My focus is security operations: monitoring, alert triage, incident response and detection.
 
 ## Skills
 - **Security operations:** SIEM, alert investigation and triage, incident response, log analysis, playbooks

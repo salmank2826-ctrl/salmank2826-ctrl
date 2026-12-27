@@ -1,16 +1,30 @@
-## Hi there 👋
+# Salman Khadim
 
-<!--
-**salmank2826-ctrl/salmank2826-ctrl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Cybersecurity Specialist | Security Operations, SIEM and EDR**
 
-Here are some ideas to get you started:
+I'm a cybersecurity professional in Lahore with an MSc in Cybersecurity and a background in UK security systems engineering, technical support and IT service delivery. My focus is security operations: monitoring, alert triage, incident response and detection.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- **Security operations:** SIEM, alert investigation and triage, incident response, log analysis, playbooks
+- **Tools:** Wazuh, Sysmon, Suricata, Wireshark, DFIR-IRIS, EDR, Microsoft Intune
+- **Governance and risk:** ISO 27001, risk assessment, security policies, awareness training
+- **Infrastructure:** TCP/IP, DNS, DHCP, VLANs, Windows Server, Active Directory, Linux, VMware
+
+## Home Lab Projects (planned)
+| Project | Goal |
+|---|---|
+| SOC detection lab | Simulate attacks on my own virtual machines and write Wazuh detection rules |
+| Network intrusion detection | Detect test traffic with Suricata and analyse it in Wireshark |
+| Incident response playbooks | Work through simulated incidents from alert to closure |
+
+## Education
+- **MSc Cybersecurity**, (2022–2023)
+- **BS (Hons) Business and Information Technology**, (2016–2020)
+
+## Certifications and Training
+- Cisco Networking Basics, Cisco Networking Academy
+- Getting Started with Cisco Packet Tracer, Cisco Networking Academy
+- Microsoft SC-200 Security Operations Analyst (currently studying)
+
+## Contact
+[salmank2826@gmail.com](mailto:salmank2826@gmail.com)
